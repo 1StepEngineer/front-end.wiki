@@ -33,20 +33,21 @@ function over(){
 不同的函数，在同一个父函数体内，return false无法阻止下个函数的执行。
 
 # css：三角形固定代码
-上箭头：.tip:before {content: '';display: inline-block;border:8px solid transparent;border-bottom-color:#3f95c4;}
-下箭头：.tip:before {content: '';display: inline-block;border:8px solid transparent;border-top-color:#3f95c4;}
-左箭头：.tip:before {content: '';display: inline-block;border:8px solid transparent;border-right-color:#3f95c4;}
-右箭头：.tip:before {content: '';display: inline-block;border:8px solid transparent;border-left-color:#3f95c4;}
+*  上箭头：.tip:before {content: '';display: inline-block;border:8px solid transparent;border-bottom-color:#3f95c4;}
+*  下箭头：.tip:before {content: '';display: inline-block;border:8px solid transparent;border-top-color:#3f95c4;}
+*  左箭头：.tip:before {content: '';display: inline-block;border:8px solid transparent;border-right-color:#3f95c4;}
+*  右箭头：.tip:before {content: '';display: inline-block;border:8px solid transparent;border-left-color:#3f95c4;}
 
 # 清浮动
 .clear{ zoom:1;}
 .clear:after{ content:''; display:block; clear:both;}
 
 # 隐藏元素方法
-display:none
-position:absolute；left：-999px;
-visibility:hidden;
-opacity:0;
+* display:none
+* position:absolute；left：-999px;
+* visibility:hidden;
+* opacity:0;
+
 其中：display:none 隐藏不占位；visibility和opacity都是隐藏占位；恰当的时候选择恰当的隐藏方式
 
 # 字体
