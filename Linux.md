@@ -1,6 +1,8 @@
 ## 系统
 ### 切换root用户
 `sudo -i`
+## systemctl
+
 ## 文件
 ### 查看文件内容
 `cat fileName`
