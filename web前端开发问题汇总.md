@@ -182,3 +182,15 @@ basicNameHtml=[
 # 父容器下n个子元素横向布局，在页面放大缩小后，子元素错位
 解决办法：每个子元素的 boxsizing:border-box
 
+# 文档监听
+``` javascript
+document.onreadystatechange=function(){
+   document.readystate=="complete";   
+//0-UNINITIALIZED：XML 对象被产生，但没有任何文件被加载。 
+//1-LOADING：加载程序进行中，但文件尚未开始解析。 
+//2-LOADED：部分的文件已经加载且进行解析，但对象模型尚未生效。 
+//3-INTERACTIVE：仅对已加载的部分文件有效，在此情况下，对象模型是有效但只读的。 
+//4-COMPLETED：文件已完全加载，代表加载成功。
+}
+```
+
