@@ -10,13 +10,15 @@
   "author": "'Mirror198829' <'412366756@qq.com'>",
   "private": false, //true 修改为 false
   "main": "dist/room-res.min.js",  
-  //新增：若不配置，其他项目中就不得用import XX from '包名'来引用，只能以包名作为起点来指定相对的路径
+  //新增：若不配置，其他项目就不得用`import XX from '包名'`引用，
+  //只能以包名作为起点来指定相对的路径
   "scripts": {
     "dev": "webpack-dev-server --inline --progress --config build/webpack.dev.conf.js",
     "start": "npm run dev",
     "build": "node build/build.js"
   },
-  "homepage": "https://github.com/Mirror198829/vue-roomReservationPlugin", //新增，记录homepage帮助npm直接链接
+  "homepage": "https://github.com/Mirror198829/vue-roomReservationPlugin", 
+  //新增，记录homepage帮助npm直接链接
   "dependencies": {……},
   "devDependencies": {……},
   "engines": {
