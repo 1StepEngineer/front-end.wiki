@@ -141,3 +141,34 @@ Vue.use(RoomRes)
 ```
 ## 3.2 npm发布
 执行npm publish即可
+
+## 其他说明
+`npm publish`在发布前有以下几点注意:
+1. 得确保代码已经提交git仓库，否则会提示 is not clean
+2. 修改版本，npm version patch
+
+参考文档：
+https://blog.csdn.net/cvper/article/details/79051048   <br/>
+https://www.jianshu.com/p/9a9ed7eaf655 
+
+#### 如何更新已有npm模块
+一、 本地更新包版本，`npm version <update_type>`
+1.查看版本`npm view cjmodule123123 versions`
+``` javascript
+E:\code\cjmodule  (cjmodule123123@2.0.2)
+λ npm view cjmodule123123 versions
+[ '1.0.0', '2.0.0', '2.0.1', '2.0.2' ]
+```
+2.更新版本`npm version <update_type>`
+`<update_type>`三个参数  <br/>
+`patch`：补丁
+`minor`：小修小改
+`major`：大修改
+ 
+* 比如我想来个1.0.1版本，注意，是最后一位修改了增1，那么命令：npm version patch   
+* 比如我想来个1.1.0版本，注意，是第二位修改了增1，那么命令：    npm version minor  
+* 比如我想来个2.0.0版本，注意，是第一位修改了增1，那么命令：    npm version major 
+ 
+二、`npm publish`提交远端npm中
+三、常用命令
+`npm unpublish cjmodule123123 --force`
