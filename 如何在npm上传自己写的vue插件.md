@@ -1,6 +1,21 @@
+# 1 开发
 ## 项目初始化
 通过`vue cli`构建 vue-roomReservationPlugin工程，根据需求封装了`roomRerservation.vue`的插件
-## 修改配置项
+## 添加index.js
+``` javascript
+import RoomRes from './components/roomRerservation.vue'
+const roomRes={
+  install:function (Vue) {
+    Vue.component('roomRes',RoomRes)
+  }
+};
+// 这里的判断很重要
+if (typeof window !== 'undefined' && window.Vue) {
+  window.Vue.use(roomRes)
+}
+export default roomRes
+```
+# 2 修改配置项
 ### 修改`package.json`
 ``` javascript
 {
@@ -38,3 +53,91 @@
   "browserslist": [……]
 }
 ```
+### 修改webpack.config.js
+```
+module.exports = {
+  context: path.resolve(__dirname, '../'),
+  entry: {
+    //app:'./src/main.js'
+    app: './src/index.js'
+  },
+```
+### 修改webpack.prod.conf.js
+* output
+``` javascript
+output: {
+    path: path.resolve(__dirname, '../dist'),
+    publicPath: '',
+    filename: 'room-res.min.js',
+    library: 'RoomRes',
+    libraryTarget: 'umd',
+    umdNamedDefine: true
+}
+```
+* externals
+``` javascript
+externals: {
+    vue: {
+      root: 'Vue',
+      commonjs: 'vue',
+      commonjs2: 'vue',
+      amd: 'vue'
+    }
+}
+```
+* plugins
+``` javascript
+new ExtractTextPlugin({
+   filename: 'room-res.min.css'
+}),
+```
+* 注释以下代码
+``` javascript
+    new webpack.optimize.CommonsChunkPlugin({
+      name: 'vendor',
+      minChunks (module) {
+        // any required modules inside node_modules are extracted to vendor
+        return (
+          module.resource &&
+          /\.js$/.test(module.resource) &&
+          module.resource.indexOf(
+            path.join(__dirname, '../node_modules')
+          ) === 0
+        )
+      }
+    }),
+    
+ new webpack.optimize.CommonsChunkPlugin({
+      name: 'app',
+      async: 'vendor-async',
+      children: true,
+      minChunks: 3
+    }),
+```
+# 3 发布
+## 3.1本地测试
+打包到本地使用
+`npm run build`
+`npm pack` <br/>
+npm pack之后，会在当前目录生成 vue-room-res-4.0.3.tgz文件
+打开一个新vue项目，在当前路径下执行
+```
+cnpm install 路径/vue-room-res-4.0.3.tgz
+```
+在新项目入口文件（main.js）中引入
+``` javascript
+import RoomRes from 'vue-room-res'
+import 'vue-room-res/dist/room-res.min.css'
+Vue.use(RoomRes)
+```
+在组件中使用
+``` html
+<template>
+  <div id="app">
+    <router-view/>
+    <room-res></room-res>
+  </div>
+</template>
+```
+## 3.2 npm发布
+执行npm publish即可
