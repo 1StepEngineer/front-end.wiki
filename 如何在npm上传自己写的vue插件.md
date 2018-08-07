@@ -1,7 +1,10 @@
+参考文档：
+https://blog.csdn.net/cvper/article/details/79051048   <br/>
+https://www.jianshu.com/p/9a9ed7eaf655 
 # 1 开发
-## 项目初始化
+## 1.1 项目初始化
 通过`vue cli`构建 vue-roomReservationPlugin工程，根据需求封装了`roomRerservation.vue`的插件
-## 添加index.js
+## 1.2 添加index.js
 ``` javascript
 import RoomRes from './components/roomRerservation.vue'
 const roomRes={
@@ -16,7 +19,7 @@ if (typeof window !== 'undefined' && window.Vue) {
 export default roomRes
 ```
 # 2 修改配置项
-### 修改`package.json`
+### 2.1 修改`package.json`
 ``` javascript
 {
   "name": "vue-room-res",
@@ -53,7 +56,7 @@ export default roomRes
   "browserslist": [……]
 }
 ```
-### 修改webpack.config.js
+### 2.2 修改webpack.config.js
 ```
 module.exports = {
   context: path.resolve(__dirname, '../'),
@@ -62,7 +65,7 @@ module.exports = {
     app: './src/index.js'
   },
 ```
-### 修改webpack.prod.conf.js
+### 2.3 修改webpack.prod.conf.js
 * output
 ``` javascript
 output: {
@@ -115,7 +118,7 @@ new ExtractTextPlugin({
     }),
 ```
 # 3 发布
-## 3.1本地测试
+## 3.1 本地测试
 打包到本地使用
 `npm run build`
 `npm pack` <br/>
@@ -142,24 +145,21 @@ Vue.use(RoomRes)
 ## 3.2 npm发布
 执行npm publish即可
 
-## 其他说明
+# 其他说明
+## npm 发布问题
 `npm publish`在发布前有以下几点注意:
 1. 得确保代码已经提交git仓库，否则会提示 is not clean
 2. 修改版本，npm version patch
 
-参考文档：
-https://blog.csdn.net/cvper/article/details/79051048   <br/>
-https://www.jianshu.com/p/9a9ed7eaf655 
-
-#### 如何更新已有npm模块
+## 如何更新已有npm模块
 一、 本地更新包版本，`npm version <update_type>`
-1.查看版本`npm view cjmodule123123 versions`
+1. 查看版本`npm view cjmodule123123 versions`
 ``` javascript
 E:\code\cjmodule  (cjmodule123123@2.0.2)
 λ npm view cjmodule123123 versions
 [ '1.0.0', '2.0.0', '2.0.1', '2.0.2' ]
 ```
-2.更新版本`npm version <update_type>`
+2. 更新版本`npm version <update_type>`
 `<update_type>`三个参数  <br/>
 `patch`：补丁
 `minor`：小修小改
