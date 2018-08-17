@@ -64,3 +64,7 @@ console.log(len) // 2
 > ## 数据结构——Set
 `set`本质是一个集合，一组无序且唯一的项组成的集合。  
 特点：key和value相同，没有重复的value
+``` javascript
+const s = new Set([1,2,3,3,2,2,1,4])
+console.log(s) // Set(4) {1, 2, 3, 4}
+```
