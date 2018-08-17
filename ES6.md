@@ -14,5 +14,23 @@
 
 ****
 # let和const
+`let`  
+1.具备块级作用域  
+2.在域解析的时候不会提升  
+3.let不允许在同一个作用域下声明已经存在的变量  
+4.在for循环中的应用 
+`const`  
+1.具备以上`let`前三点  
+2.声明时必须赋值  
+3.声明的常量如果是数据类型的时候不可改变值，如果是引用类型：对象里面的值如何变化，是没有关系的
+``` javascript
+const a = 10
+a = 5
+//结果：Uncaught TypeError: Assignment to constant variable.
+    at <anonymous>:1:3
+const b = {num:10}
+b.num = 5
+//结果 5
+```
 
 # 变量的解构解析
