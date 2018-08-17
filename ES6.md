@@ -38,6 +38,7 @@ b.num = 5
 ``` javascript
 let [a,b,c]=[1,3,4]
 console.log(a,b,c) // 1 3 4
+
 let [a,[[b],c]] = [1,[[5],9]]
 console.log(a,b,c) // 1 5 9
 ```
@@ -55,6 +56,7 @@ console.log(a) // a is not defined
 ``` javascript
 let [a,b,c,d] = '1234'
 console.log(a,b,c,d) //1 2 3 4
+
 let {length:len}="cj"
 console.log(len) // 2
 ```
