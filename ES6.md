@@ -1,7 +1,7 @@
 # 目录
 ###  [let&const](#let和const) 
 ###  [变量的解构解析](#变量解构解析) 
-###  [数据结构](#数据结构)
+###  [数据结构](#数据结构详解)
 > #### Set
 > #### Map
 ###  iterator和for-of循环
@@ -60,4 +60,4 @@ console.log(a,b,c,d) //1 2 3 4
 let {length:len}="cj"
 console.log(len) // 2
 ```
-# 数据结构
+# 数据结构详解
