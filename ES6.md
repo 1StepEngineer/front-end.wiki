@@ -9,5 +9,5 @@
 ## Symbol数据类型
 ## 内置对象的扩展
 ## 函数的扩展，箭头函数
-## <a href='https://github.com/Mirror198829/promise' target="blank">异步操作之Promise</a>
+## <a href='https://github.com/Mirror198829/promise' target="_blank">异步操作之Promise</a>
 [使用Markdown语法增加的跳转到“前言”的链接](#前言) 
