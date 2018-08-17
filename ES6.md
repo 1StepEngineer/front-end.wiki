@@ -103,5 +103,13 @@ console.log(map) //Map(1) {"abc" => 2}
 //Map类的属性
 map.size //2
 //Map类的方法
-//1.set(key,value)
+//1.set(key,value) 新增
+//2.get(key) 获取key对应的键值
+//3.delete(key) 删除某个键，返回布尔值
+//4.has（key） 返回布尔值
+//5.clear() 清除所有数据，无返回值
+//6.keys（）返回键名的遍历器
+//7.values() 返回键值的遍历器
+//8.entries() 返回键值对
+//9.forEach() 
 ```
