@@ -67,4 +67,22 @@ console.log(len) // 2
 ``` javascript
 const s = new Set([1,2,3,3,2,2,1,4])
 console.log(s) // Set(4) {1, 2, 3, 4}
+
+//Set类的属性
+s.size //4 获取set类的长度
+
+//Set类的方法
+// 1.set.add(value)  添加一个数据
+s.add(5) // Set(5){1,2,3,4,5}
+// 2.set.delete(value)  删除指定数据，返回布尔值，表示删除是否成功
+s.delete(5) //true
+// 3.set.has(value) 判断该值是否为Set的成员，返回一个布尔值
+s.has(1) //true
+// 4.set.clear() 清除所有数据，没有返回值
+s.clear()
+// 5.keys() 返回键名的遍历器   SetIterator {1, 2, 3, 5, 6}
+// 6.values() 返回键值的遍历器 SetIterator {1, 2, 3, 5, 6}
+// 7.entries() 返回键值对的遍历器 SetIterator {1, 2, 3, 5, 6}
+// 6.forEach() 回调函数遍历每个成员
+s.forEach((value,key,set) => {})
 ```
