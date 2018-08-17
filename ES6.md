@@ -62,7 +62,8 @@ console.log(len) // 2
 ```
 # 数据结构详解
 > ## 数据结构——Set
-`set`本质是一个集合，一组无序且唯一的项组成的集合。  
+本质是一个集合类数据结构，类似数组的形式  
+`set`是一组无序且唯一的项组成的集合。  
 特点：key和value相同，没有重复的value
 ``` javascript
 const s = new Set([1,2,3,3,2,2,1,4])
@@ -86,3 +87,21 @@ s.clear()
 s.forEach((value,key,set) => {})
 ```
 > ## 数据结构——Map
+字典型数据结构，字典使用的是[键,值]的形式储存数据  
+为了解决对象“键”仅为字符串的局限性，Map的“键”的范围不限于字符串 
+如果有相同的键，则会取最后一个值
+``` javascript
+const map = new Map([
+  ['a',1],
+  ['b',2]
+])
+console.log(map)//结果： Map(2){'a'=>1,'b'=>2}
+
+var map = new Map([['abc',1],['abc',2]])
+console.log(map) //Map(1) {"abc" => 2} 
+
+//Map类的属性
+map.size //2
+//Map类的方法
+//1.set(key,value)
+```
