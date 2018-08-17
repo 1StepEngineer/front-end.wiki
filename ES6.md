@@ -2,7 +2,7 @@
 ###  [let&const](#let和const) 
 ###  [变量的解构解析](#变量解构解析) 
 ###  数据结构
-> #### [Set](#Set)
+> #### [Set](#数据结构Set)
 > #### Map
 ###  iterator和for-of循环
 ###  class的基本使用
@@ -60,4 +60,4 @@ console.log(a,b,c,d) //1 2 3 4
 let {length:len}="cj"
 console.log(len) // 2
 ```
-# 数据结构 Set
+# 数据结构Set
