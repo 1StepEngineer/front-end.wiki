@@ -70,7 +70,6 @@ console.log(s) // Set(4) {1, 2, 3, 4}
 
 //Set类的属性
 s.size //4 获取set类的长度
-
 //Set类的方法
 // 1.set.add(value)  添加一个数据
 s.add(5) // Set(5){1,2,3,4,5}
