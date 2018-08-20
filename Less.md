@@ -31,3 +31,9 @@
  border:@width @style @color;
 }
 ```
+> 作用域
+``` less
+.box{
+ @a:10px; /*** 这边的a只能在.box起到作用，在.box外面是无反应的 ***/
+}
+```
