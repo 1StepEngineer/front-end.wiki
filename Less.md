@@ -16,4 +16,18 @@
 ```
 # 变量
 通过变量定义一系列通用样式，然后再其他地方调用该样式。作用：做全局样式。  
+``` css
+@width:12;
+@height:100px;
+.border{
+  width:@width*1px;
+  height:@height;
+}
 
+@width:2px;
+@style:'solid';
+@color:'red';
+.box{
+ border:@width @style @color;
+}
+```
