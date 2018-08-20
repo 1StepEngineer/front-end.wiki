@@ -4,10 +4,10 @@
 ###  [数据结构](#数据结构详解)
 > #### Set
 > #### Map
-###  iterator和for-of循环
+###  [iterator和for-of循环](#iterator和for-of)
+###  Symbol数据类型(#Symbol)
 ###  class的基本使用
 ###  class的继承
-###  Symbol数据类型
 ###  内置对象的扩展
 ###  函数的扩展，箭头函数
 ###  <a href="https://github.com/Mirror198829/promise">异步操作之Promise</a>
@@ -113,3 +113,15 @@ map.size //2
 //8.entries() 返回键值对
 //9.forEach() 
 ```
+# iterator和for-of
+基本概念:  
+ES6新增`Set`和`Map`两种数据结构，加上原本的数组和对象，一共行程4种数据集合。  
+Iterator是一种接口，为不同的数据结构提供统一的访问机制。任何数据结构只要部署该接口，就可以完成遍历操作。  
+作用：  
+为各种数据结构，提供一个统一、简便的访问接口  
+使得数据结构的成员能够按某种次序排列  
+新增遍历命令 `for of`，Iterator接口主要提供`for of`消费
+
+# Symbol
+ES6新增Symbol数据类型  
+基本数据类型：`Null Undefined Number Boolean String Symbol`
