@@ -7,7 +7,9 @@
 # 嵌套
 ``` css
 #main{background:red;
- #left{background:yellow;}
+ #left{background:yellow;
+   &:hover{background:gray;} /*** &的使用 ***/
+ }
  #right{background:green;}
 }
 ```
