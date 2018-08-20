@@ -5,7 +5,7 @@
 </div>
 ```
 # 嵌套
-``` css
+``` less
 #main{background:red;
  #left{background:yellow;
    &:hover{background:gray;} /*** &的使用 ***/
@@ -16,7 +16,7 @@
 ```
 # 变量
 通过变量定义一系列通用样式，然后再其他地方调用该样式。作用：做全局样式。  
-``` css
+``` less
 @width:12;
 @height:100px;
 .border{
@@ -25,7 +25,7 @@
 }
 
 @width:2px;
-@style:'solid';
+@style:solid;
 @color:'red';
 .box{
  border:@width @style @color;
