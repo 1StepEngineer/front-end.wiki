@@ -61,4 +61,15 @@
 }
 ```
 #### 带参数混合
+``` less
+.border(@color){
+  border:1px solid @color;
+}
+.left{
+ .border(#ccc);
+}
+.right{
+ .border(#b7b7b7);
+}
+```
 
