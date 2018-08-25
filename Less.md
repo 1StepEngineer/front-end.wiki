@@ -72,4 +72,15 @@
  .border(#b7b7b7);
 }
 ```
-
+#### 带多参数混合
+``` less
+.border(@width,@color){
+ border:@width solid @color
+}
+.left{
+ .border(2px,#ccc);
+}
+.right{
+ .border(1px,#b7b7b7);
+}
+```
