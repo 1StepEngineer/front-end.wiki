@@ -84,3 +84,15 @@
  .border(1px,#b7b7b7);
 }
 ```
+#### 带默认值的参数混合
+``` less
+.border(@width:1px,@style:solid,@color:red){
+  border:@width solid #ccc;
+}
+.left{
+  .border(1px,dotted);
+}
+.right{
+ .border(3px)
+}
+```
