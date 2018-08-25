@@ -97,7 +97,7 @@
 }
 ```
 #### arguments变量
-arguments代表所有参数（但是不在乎参数的顺序）
+arguments代表所有参数（适用于不在乎参数顺序的情形）
 ``` less
 .border(@width:1px,@style:solid){
  border:@arguments #033333;
