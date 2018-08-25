@@ -96,3 +96,10 @@
  .border(3px)
 }
 ```
+#### arguments变量
+arguments代表所有参数（但是不在乎参数的顺序）
+``` less
+.border(@width:1px,@style:solid){
+ border:@arguments #033333;
+}
+```
