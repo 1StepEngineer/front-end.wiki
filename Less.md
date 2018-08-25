@@ -38,6 +38,7 @@
 }
 ```
 # 混合
+将一个定义好的classA样式引入另一个classB中，实现classB 继承 classA的所有属性
 ``` less
 .border{1px solid red}
 .left{
