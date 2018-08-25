@@ -37,3 +37,13 @@
  @a:10px; /*** 这边的a只能在.box起到作用，在.box外面是无反应的 ***/
 }
 ```
+# 混合
+``` less
+.border{1px solid red}
+.left{
+  .border
+}
+.right{
+ .border
+}
+```
