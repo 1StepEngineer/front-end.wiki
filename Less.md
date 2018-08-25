@@ -39,6 +39,7 @@
 ```
 # 混合
 将一个定义好的classA样式引入另一个classB中，实现classB 继承 classA的所有属性
+#### 简单混合
 ``` less
 .classA{border:1px solid red}
 .left{
@@ -48,3 +49,16 @@
  .border;
 }
 ```
+``` less
+.clearFix{
+ *zoom:1;
+ &:after{
+    content:'';display:block;clear:both;
+ }
+}
+#main{
+ .clearFix;
+}
+```
+#### 带参数混合
+
