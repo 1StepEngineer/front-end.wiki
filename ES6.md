@@ -225,6 +225,9 @@ function sum(base,...arr,end){} //错误
 #### 箭头函数
 ``` javascript
 //1.箭头函数体内没有自己的this对象。使用的时候，其内部的this是定义时所在环境的对象，而不是使用时所在环境的对象
+//不能使用箭头函数使用call apply bind去改变其内部this指向
+//2.箭头函数体内没有arguments对象，如果要使用，需要用Rest参数代替
+//3.箭头函数不可以当作构造函数，不可以使用new命令，否则会抛错
 const fn =  a => a 
 const fn = function(a){
  return a;
