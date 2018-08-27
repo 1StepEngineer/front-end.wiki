@@ -5,10 +5,10 @@
 > #### Set
 > #### Map
 ###  [iterator和for-of循环](#iterator和for-of)
-###  Symbol数据类型(#Symbol)
+###  [Symbol数据类型](#Symbol)
 ###  class的基本使用
 ###  class的继承
-###  内置对象的扩展
+###  [内置对象的扩展](#内置对象的扩展详解)
 ###  函数的扩展，箭头函数
 ###  <a href="https://github.com/Mirror198829/promise">异步操作之Promise</a>
 
@@ -125,3 +125,14 @@ Iterator是一种接口，为不同的数据结构提供统一的访问机制。
 # Symbol
 ES6新增Symbol数据类型  
 基本数据类型：`Null Undefined Number Boolean String Symbol`
+
+# 内置对象的扩展详解
+#### 1. 字符串扩展
+``` javascript
+//模板字符串
+let html = `<ul>
+               <li></li>
+            </ul>`
+```
+#### 2. 数组扩展
+#### 3. 对象扩展
