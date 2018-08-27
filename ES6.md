@@ -135,7 +135,7 @@ let navName = '概览'
 let html = `<ul>
 <li>${'首页'}</li>
 <li class="${falg ? 'show' : 'hide'}">${navName}</li>
-            </ul>`
+</ul>`
 //模板字符串方法
 // repeat
 let str1 = 'a'
@@ -157,4 +157,25 @@ str.endsWith('n') //true
 str.endsWidth('a') //true
 ```
 #### 2. 数组扩展
+``` javascript
+//Array.from()  将类数组转换成数组
+let list = document.querySelectorAll('li');
+Array.from(list)
+```
+//Array.of() 创建一个数组
+let arr = Array.of(1) //[1]
+
+//find() 查找符合条件的元素，返回第一个符合要求的元素
+//findIndex() 返回符合条件元素的下标
+let arr = [1,2,3,4]
+let res = arr.find((a) => {
+   return a < 2;
+})  // 1
+let resIndex = arr.findIndex((a) => {
+   return a < 2;
+})  // 0
+
+//fill() 填充元素
+let arr = [1,2,3,4]
+arr.fill('abc') //['abc','abc,'abc','abc']
 #### 3. 对象扩展
