@@ -130,8 +130,11 @@ ES6新增Symbol数据类型
 #### 1. 字符串扩展
 ``` javascript
 //模板字符串
+let flag = true
+let navName = '概览'
 let html = `<ul>
-               <li></li>
+               <li>${'首页'}</li>
+               <li class="${falg ? 'show' : 'hide'}">${navName}</li>
             </ul>`
 ```
 #### 2. 数组扩展
