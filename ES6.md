@@ -136,6 +136,25 @@ let html = `<ul>
                <li>${'首页'}</li>
                <li class="${falg ? 'show' : 'hide'}">${navName}</li>
             </ul>`
+//模板字符串方法
+// repeat
+let str1 = 'a'
+let str2 = str1.repeat(3)  // 'aaa'
+
+//includes() 是否包含
+let str = 'qianduan';
+str.includes('qi') //true
+str.includes('ttt') // false
+
+//startWith()  判断字符串是否以xxx开头
+let str = 'qianduan'
+str.startsWith('q') //true
+str.startsWidth('a') //false
+
+//endsWith() 判断是否以XXX结尾
+let str = 'qianduan'
+str.endsWith('n') //true
+str.endsWidth('a') //true
 ```
 #### 2. 数组扩展
 #### 3. 对象扩展
