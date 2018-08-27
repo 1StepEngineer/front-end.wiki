@@ -9,7 +9,7 @@
 ###  class的基本使用
 ###  class的继承
 ###  [内置对象的扩展](#内置对象的扩展详解)
-###  函数的扩展，箭头函数
+###  [函数的扩展，箭头函数](#函数扩展)
 ###  <a href="https://github.com/Mirror198829/promise">异步操作之Promise</a>
 
 ****
@@ -192,3 +192,5 @@ let obj2 = {a:2,b:3}
 let obj3 = {c:'abc'}
 Object.assign(obj1,obj2,obj3) //{a:2,b:3,c:'abc'}
 ```
+# 函数扩展
+
