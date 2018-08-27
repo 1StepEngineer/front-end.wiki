@@ -133,8 +133,8 @@ ES6新增Symbol数据类型
 let flag = true
 let navName = '概览'
 let html = `<ul>
-               <li>${'首页'}</li>
-               <li class="${falg ? 'show' : 'hide'}">${navName}</li>
+<li>${'首页'}</li>
+<li class="${falg ? 'show' : 'hide'}">${navName}</li>
             </ul>`
 //模板字符串方法
 // repeat
