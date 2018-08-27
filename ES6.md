@@ -175,8 +175,9 @@ let resIndex = arr.findIndex((a) => {
    return a < 2;
 })  // 0
 
-//fill() 填充元素
+//fill(str,[startIndex,endIndex]) 填充从startIndex到endIndex元素
 let arr = [1,2,3,4]
 arr.fill('abc') //['abc','abc,'abc','abc']
+arr.fill('abc',1,3) //[1,'abc','abc',4]
 ```
 #### 3. 对象扩展
