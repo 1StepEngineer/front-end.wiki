@@ -199,10 +199,27 @@ Object.assign(obj1,obj2,obj3) //{a:2,b:3,c:'abc'}
 * 2.函数的rest参数
 * 3.箭头函数
 */
+
+//默认参数
 function fn(a=10,b=20){
   console.log(a+b)
 }
 fn() //30
 fn(0,10) //10
+
+//rest参数形式为("...变量名"),用于获取函数的多余参数
+//rest参数搭配的变量是一个数组,该变量将多余的参数放入数组
+function sum(...arr){
+  let res = 0
+  arr.forEach((item,key) => {
+    res += item
+  })
+  return res;
+}
+sum(1,2,3,4) //10
+
+//rest参数前可以再写一个参数，但末尾不可以再写参数
+function sum(base,...arr){} 
+function sum(base,...arr,end){} //错误
 ```
 
