@@ -234,5 +234,6 @@ const fn = (a,b) => {
   b = b*2
   return a + b
 }
+const fn = (a,b) => ({a,b}) //{a:1,b:2}
 ```
 
