@@ -222,4 +222,17 @@ sum(1,2,3,4) //10
 function sum(base,...arr){} 
 function sum(base,...arr,end){} //错误
 ```
+#### 箭头函数
+``` javascript
+const fn =  a => a 
+const fn = function(a){
+ return a;
+}
+const fn = (a,b) => a + b;
+const fn = (a,b) => {
+  a = a*2
+  b = b*2
+  return a + b
+}
+```
 
