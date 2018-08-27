@@ -181,3 +181,14 @@ arr.fill('abc') //['abc','abc,'abc','abc']
 arr.fill('abc',1,3) //[1,'abc','abc',4]
 ```
 #### 3. 对象扩展
+``` javascript
+//Object.is()
+console.log(Object.is(NaN,NaN)) //true
+console.log(Object.is(-0,+0)) //false
+//Object.assign() 
+//用于对象的合并，将源对象所有可枚举属性复制到目标对象
+let obj1 = {a:1}
+let obj2 = {a:2,b:3}
+let obj3 = {c:'abc'}
+Object.assign(obj1,obj2,obj3) //{a:2,b:3,c:'abc'}
+```
