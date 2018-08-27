@@ -161,7 +161,7 @@ str.endsWidth('a') //true
 //Array.from()  将类数组转换成数组
 let list = document.querySelectorAll('li');
 Array.from(list)
-```
+
 //Array.of() 创建一个数组
 let arr = Array.of(1) //[1]
 
@@ -178,4 +178,5 @@ let resIndex = arr.findIndex((a) => {
 //fill() 填充元素
 let arr = [1,2,3,4]
 arr.fill('abc') //['abc','abc,'abc','abc']
+```
 #### 3. 对象扩展
