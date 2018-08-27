@@ -193,4 +193,16 @@ let obj3 = {c:'abc'}
 Object.assign(obj1,obj2,obj3) //{a:2,b:3,c:'abc'}
 ```
 # 函数扩展
+``` javascript
+/*函数的扩展
+* 1.为函数指定默认值
+* 2.函数的rest参数
+* 3.箭头函数
+*/
+function fn(a=10,b=20){
+  console.log(a+b)
+}
+fn() //30
+fn(0,10) //10
+```
 
