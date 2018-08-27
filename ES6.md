@@ -224,6 +224,7 @@ function sum(base,...arr,end){} //错误
 ```
 #### 箭头函数
 ``` javascript
+//1.箭头函数体内没有自己的this对象。使用的时候，其内部的this是定义时所在环境的对象，而不是使用时所在环境的对象
 const fn =  a => a 
 const fn = function(a){
  return a;
