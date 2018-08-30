@@ -47,4 +47,16 @@ p1.showName == p2.showName //false
 */
 ```
 #### 原型模式
-
+原型:prototype,要写在构造函数的下面
+``` javascript
+function (name){
+   this.name = name 
+}
+CreatePerson.prototype.sayName = function(){
+  alert(this.name)
+}
+new CreatePerson('小明').sayName()
+var p1 = new CreatePerson('x')
+var p2 = new CreatePerson('y')
+p1.sayName == p2.sayName //true
+```
