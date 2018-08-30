@@ -7,7 +7,7 @@
 ###  [iterator和for-of循环](#iterator和for-of)
 ###  [Symbol数据类型](#Symbol)
 ###  [class的基本使用](#class基本使用)
-###  class的继承
+###  [class的继承](#class继承)
 ###  [内置对象的扩展](#内置对象的扩展详解)
 ###  [函数的扩展，箭头函数](#函数扩展)
 ###  <a href="https://github.com/Mirror198829/promise">异步操作之Promise</a>
@@ -266,3 +266,4 @@ console.log(Object.keys(Person.prototype)) // [] 是一个空数组，从而证�
 ```
 6. constructor是类的默认方法，通过new生成对象实例时，自动调用该方法。一个类必须有constructor方法，若未定义，一个空的constructor会被默认添加。  
 7. 生成类的写法与es5相同，但如果未加new，像函数一样调用class，将会报错
+# class继承
