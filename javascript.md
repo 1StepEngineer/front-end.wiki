@@ -27,4 +27,15 @@ function createPerson(name){
 createPerson('小明').showName()
 createPerson('小强').showName()
 ```
+工厂模式虽然解决了创建多个类似的对象，并没有解决对象识别的问题。因此引出`构造函数模式`
+#### 构造函数模式
 当new去调用函数，函数中的this就是创建出来的对象，并且函数返回值（隐式返回）就是this的这个对象。这个是规则。
+``` javascript
+function CreatePerson(name){
+   this.name = name 
+   this.showName = function(){
+     alert(this.name)
+ }
+}
+new CreatePerson('小明').showName()
+```
