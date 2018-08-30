@@ -27,4 +27,4 @@ function createPerson(name){
 createPerson('小明').showName()
 createPerson('小强').showName()
 ```
-当new去调用函数，函数中的this就是创建出来的对象，并且函数返回值就是this的这个对象。这个是规则。
+当new去调用函数，函数中的this就是创建出来的对象，并且函数返回值（隐式返回）就是this的这个对象。这个是规则。
