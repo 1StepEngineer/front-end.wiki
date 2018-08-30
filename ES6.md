@@ -6,7 +6,7 @@
 > #### Map
 ###  [iterator和for-of循环](#iterator和for-of)
 ###  [Symbol数据类型](#Symbol)
-###  class的基本使用
+###  [class的基本使用](#class基本使用)
 ###  class的继承
 ###  [内置对象的扩展](#内置对象的扩展详解)
 ###  [函数的扩展，箭头函数](#函数扩展)
@@ -240,4 +240,5 @@ const fn = (a,b) => {
 }
 const fn = (a,b) => ({a,b}) //{a:1,b:2}
 ```
+# class基本使用
 
