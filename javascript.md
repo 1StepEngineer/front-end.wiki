@@ -13,3 +13,17 @@ var tab = new Tab()
 #### 对象的组成
 * 方法（行为、操作）——函数：过程、动态的
 * 属性——变量：状态、静态的
+#### 工厂模式
+封装函数
+``` javascript
+function createPerson(name){
+  var obj = new Object()
+  obj.name = name
+  obj.showName = function(){
+     alert(this.name)
+ }
+  return obj
+}
+createPerson('小明').showName()
+createPerson('小强').showName()
+```
