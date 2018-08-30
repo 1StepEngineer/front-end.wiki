@@ -241,4 +241,15 @@ const fn = (a,b) => {
 const fn = (a,b) => ({a,b}) //{a:1,b:2}
 ```
 # class基本使用
-
+``` javascript
+class Person{
+  constructor(name,age){
+     this.name = name
+     this.age = age
+ }
+ //指定原型上的方法
+ print(){
+   console.log(this.name+'的年龄：'+this.age)
+ }
+}
+```
