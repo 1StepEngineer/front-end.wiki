@@ -242,7 +242,11 @@ const fn = (a,b) => ({a,b}) //{a:1,b:2}
 ```
 # class基本使用
 以下写法就是es5的语法糖，看起来更加清晰，es5中构造函数和类都是同一个函数  
-es5：https://github.com/Mirror198829/front-end/wiki/javascript
+es5：https://github.com/Mirror198829/front-end/wiki/javascript  
+1. Person中的constructor是构造方法，es5中的构造函数Person 对应es6中的Person的构造方法
+2. this关键字指向实例对象  
+3. 定义`类`的方法，前面不需要加上`function`关键字，类里面的方法之间不能用`逗号`分割，否则会报错  
+4. 类中定义的方法都是定义在es5中的prototype属性上面
 ``` javascript
 class Person{
   constructor(name,age){
