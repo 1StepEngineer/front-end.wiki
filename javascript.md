@@ -38,4 +38,11 @@ function CreatePerson(name){
  }
 }
 new CreatePerson('小明').showName()
+var p1 = CreatePerson('x')
+var p2 = CreatePerson('y')
+p1.showName == p2.showName //false
+/* 这个false代表：
+* p1和p2定义的showName用的是两个地址，会占用多次内存。如果每次都构建，就会极大消耗内存
+* 解决上述问题，引入下面原型模式
+*/
 ```
