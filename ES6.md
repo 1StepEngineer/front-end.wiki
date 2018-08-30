@@ -241,7 +241,8 @@ const fn = (a,b) => {
 const fn = (a,b) => ({a,b}) //{a:1,b:2}
 ```
 # class基本使用
-以下写法就是es5的语法糖，看起来更加清晰，es5中构造函数和类都是同一个函数
+以下写法就是es5的语法糖，看起来更加清晰，es5中构造函数和类都是同一个函数  
+es5：https://github.com/Mirror198829/front-end/wiki/javascript
 ``` javascript
 class Person{
   constructor(name,age){
