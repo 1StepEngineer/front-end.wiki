@@ -6,13 +6,14 @@ var date = new Date()
 //自定义对象
 var tab = new Tab()
 ```
-#### 面向对象编程（oop）的特点
+## 面向对象编程（oop）的特点
 * 封装：只能通过对象来访问方法
 * 继承：从已有对象上继承新的对象
 * 多态：用的不多，不像java/php，多对象的不同形态
-#### 对象的组成
+## 对象的组成
 * 方法（行为、操作）——函数：过程、动态的
 * 属性——变量：状态、静态的
+## 面向对象模式
 #### 工厂模式
 封装函数
 ``` javascript
@@ -59,4 +60,15 @@ new CreatePerson('小明').sayName()
 var p1 = new CreatePerson('x')
 var p2 = new CreatePerson('y')
 p1.sayName == p2.sayName //true
+```
+> 面相对象模式总结
+常规写法是：构造函数+原型模式  
+原型模式里面放入的不会改变的方法和属性，会改变的属性均放入构造函数  
+``` 
+function 构造函数(){
+   this.属性
+}
+构造函数.原型.方法 = function(){}
+let 对象1 = new 构造函数()
+对象1.方法()
 ```
