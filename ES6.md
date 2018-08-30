@@ -262,6 +262,7 @@ class Person{
 4. 类中定义的方法都是定义在es5中的prototype属性上面  
 5. 定义在类上的方法都是不可枚举的 
 ``` javascript
-console.log(Object.keys(Person.prototype)) // [] 是一个空数组
+console.log(Object.keys(Person.prototype)) // [] 是一个空数组，从而证明不可枚举
 ```
-
+6. constructor是类的默认方法，通过new生成对象实例时，自动调用该方法。一个类必须有constructor方法，若未定义，一个空的constructor会被默认添加。  
+7. 生成类的写法与es5相同，但如果未加new，像函数一样调用class，将会报错
