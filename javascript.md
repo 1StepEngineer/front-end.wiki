@@ -89,11 +89,11 @@ CreatePerson.prototype.sayName = function(){
 let p1 = new CreatePerson('小明')
 p1.sayName()
 //子类
-function CreateStar(name,work){
+function CreateStar(name,job){
   CreatePerson.call(this,name)  //子类属性继承父类的方法,同时要改变this的指向
-  this.work = work
+  this.job = job
 }
-CreateStar.prototype = CreatePerson.prototype
+CreateStar.prototype = CreatePerson.prototype  //方法的继承
 ```
 
 
