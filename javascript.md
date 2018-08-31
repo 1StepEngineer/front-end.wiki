@@ -93,7 +93,19 @@ function CreateStar(name,job){
   CreatePerson.call(this,name)  //子类属性继承父类的方法,同时要改变this的指向
   this.job = job
 }
-CreateStar.prototype = CreatePerson.prototype  //方法的继承
+CreateStar.prototype.showJob = function(){
+  alert(this.job)
+}
+CreateStar.prototype = CreatePerson.prototype  //方法的继承,产生问题是引用地址的赋值，会导致父类也获取到子类的方法。优化如下
+```
+``` javascript
+//继承函数封装
+function extend(obj1,obj2){
+   for(var attr in obj2){
+     obj1[attr] = obj2[attr]
+ }
+}
+extend( CreateStar.prototype, CreatePerson.prototype )
 ```
 
 
