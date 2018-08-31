@@ -267,3 +267,4 @@ console.log(Object.keys(Person.prototype)) // [] 是一个空数组，从而证�
 6. constructor是类的默认方法，通过new生成对象实例时，自动调用该方法。一个类必须有constructor方法，若未定义，一个空的constructor会被默认添加。  
 7. 生成类的写法与es5相同，但如果未加new，像函数一样调用class，将会报错
 # class继承
+ES5: https://github.com/Mirror198829/front-end/wiki/javascript#%E7%BB%A7%E6%89%BF
