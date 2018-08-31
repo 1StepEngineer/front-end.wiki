@@ -73,3 +73,28 @@ function 构造函数(){
 let 对象1 = new 构造函数()
 对象1.方法()
 ```
+# 继承
+在原有对象的基础上，修改后得到一个新的对象，不影响原有对象的功能  
+继承：子类不影响父类，子类可以继承父类的一些功能(代码复用)  
+属性的继承：调用父类的构造函数 call  
+方法的继承：父类原型赋值给子类原型
+``` javascript
+//父类
+function CreatePerson(name){
+   this.name = name
+}
+CreatePerson.prototype.sayName = function(){
+   alert(this.name)
+}
+let p1 = new CreatePerson('小明')
+p1.sayName()
+//子类
+function CreateStar(name,work){
+  CreatePerson.call(this,name)  //子类属性继承父类的方法,同时要改变this的指向
+  this.work = work
+}
+CreateStar.prototype = CreatePerson.prototype
+```
+
+
+
