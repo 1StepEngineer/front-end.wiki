@@ -105,7 +105,7 @@ function extend(obj1,obj2){
      obj1[attr] = obj2[attr]
  }
 }
-extend( CreateStar.prototype, CreatePerson.prototype )
+extend( CreateStar.prototype, CreatePerson.prototype ) //优化之后的结果
 ```
 
 
