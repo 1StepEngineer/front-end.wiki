@@ -96,7 +96,9 @@ function CreateStar(name,job){
 CreateStar.prototype.showJob = function(){
   alert(this.job)
 }
-CreateStar.prototype = CreatePerson.prototype  //方法的继承,产生问题是引用地址的赋值，会导致父类也获取到子类的方法。优化如下
+//方法的继承,产生问题是引用地址的赋值，会导致父类也获取到子类的方法。
+CreateStar.prototype = CreatePerson.prototype  
+//优化如下
 ```
 ``` javascript
 //继承函数封装
