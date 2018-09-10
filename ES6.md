@@ -74,6 +74,30 @@ import abc from './a.js' //引入默认模块
 export {m,n} //导出指定模块
 export default 100 //导出默认模块
 ```
+模块导出的是对原来值的引用  
+- 不可以直接在导入模块后修改值  
+- 可以通过融入模块提供的方法修改被导入模块内部的值  
+- 所有导入的内容都是 `引用关系`
+``` javascript
+//a.js
+var num = 0
+var add = function(){
+   num ++
+}
+export {num,add}
+//b.js
+import {num,add} from './a.js'
+add()
+add()
+add()
+add()
+add()
+console.log(num)
+//main.js
+import {num,add} from './a.js'
+import './b.js'  // 5
+console.log(num) //5
+```
 # 数据结构详解
 > ## 数据结构——Set
 本质是一个集合类数据结构，类似数组的形式  
