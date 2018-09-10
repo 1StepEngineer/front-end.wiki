@@ -43,6 +43,11 @@ console.log(a,b,c) // 1 3 4
 
 let [a,[[b],c]] = [1,[[5],9]]
 console.log(a,b,c) // 1 5 9
+
+let [a,b,……r] = [10,20,30,40,50,60,70,80]
+console.log(a) //10
+console.log(b) //20
+console.log(r) //[30,40,50,60,70,80]
 ```
 > #### 对象的解构赋值
 ``` javascript
