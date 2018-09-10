@@ -58,6 +58,24 @@ let{a:b}={a:1}
 console.log(b) // 1
 console.log(a) // a is not defined
 ```
+复杂的示例
+``` javascript
+var arr = [
+  {
+    a:1,
+    b:[200,300,400]
+  },
+  {
+    m:10,
+    n:20
+  }
+]
+var [{b},{n}] = arr
+console.log(b) //[200,300,400] 
+console.log(n) //20
+var [{b:[x]}] = arr
+console.log(x) //200
+```
 > #### 基本类型的解构赋值
 使用较少
 ``` javascript
