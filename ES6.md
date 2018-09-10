@@ -67,6 +67,13 @@ console.log(len) // 2
 默认情况下就是异步加载(defer),即先加载html，加载好下载js，然后立刻执行  
 import 写法无论写在什么位置，都会被提前调用  
 一个模块多次被加载只执行一遍
+``` javascript
+import {m,n} from './a.js' //引入指定模块
+import abc from './a.js' //引入默认模块
+
+export {m,n} //导出指定模块
+export default 100 //导出默认模块
+```
 # 数据结构详解
 > ## 数据结构——Set
 本质是一个集合类数据结构，类似数组的形式  
