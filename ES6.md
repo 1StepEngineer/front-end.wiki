@@ -29,8 +29,7 @@
 ``` javascript
 const a = 10
 a = 5
-//结果：Uncaught TypeError: Assignment to constant variable.
-    at <anonymous>:1:3
+//结果：Uncaught TypeError: Assignment to constant variable. at <anonymous>:1:3
 const b = {num:10}
 b.num = 5
 //结果 5
