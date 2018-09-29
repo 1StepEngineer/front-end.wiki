@@ -17,3 +17,19 @@
 缺点：rewrite功能不强大，模块没有Apache多
 ## 安装
 linux安装：经常报错的问题有缺少gc++，缺少pcre、zlib等库
+``` javascript
+cd /home/caojing/下载
+tar -zxvf nginx-1.15.4.tar.gz
+cd nginx-1.15.4
+ ./configure
+su
+[root@test ~]# rm -f /var/run/yum.pid
+[root@test nginx-1.15.4]# yum -y install pcre pcre-devel
+[root@test nginx-1.15.4]# yum -y install zlib zlib-devel
+[root@test nginx-1.15.4]# ./configure
+[root@test nginx-1.15.4]# make
+[root@test nginx-1.15.4]# make install
+[root@test /]# cd /usr/local
+[root@test local]# ls
+bin  etc  games  include  lib  lib64  libexec  nginx  sbin  share  src
+```
