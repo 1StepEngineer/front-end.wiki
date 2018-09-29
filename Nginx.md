@@ -33,3 +33,8 @@ su
 [root@test local]# ls
 bin  etc  games  include  lib  lib64  libexec  nginx  sbin  share  src
 ```
+#### 相关命令
+``` javascript
+//nginx启动
+[root@test ~]# /usr/local/nginx/sbin/nginx -c /usr/local/nginx/conf/nginx.conf
+```
