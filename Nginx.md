@@ -59,3 +59,26 @@ server {
 ## 负载均衡
 现象：当一台服务器单位时间内访问量越大，服务器压力也越大。当超过自身承受力时，服务器会崩溃。  
 解决：负载均衡分担服务器压力。建立N多服务器组成一个服务器集群，先访问我一个中间服务器，中间服务器在服务器集群中选择压力较小的服务器，然后将访问请求引入该服务器。最终保证服务器集群中的每个服务器压力趋于平衡，分担服务器压力。
+``` javascript
+[root@test conf]# touch fzjh.conf
+[root@test conf]# vi fzjh.conf
+```
+``` javascript
+user root;
+worker_processes 4; //进程数
+events{
+      worker_connections 1024;  //一次连接的ip数目
+      }
+http{
+     upstream mypro {
+             server 111.13.100.92;   //负载均衡的服务器地址
+             server 111.231.156.108;
+             }
+     server{
+            listen 8080;
+            location / {
+                    proxy_pass http://mypro; //mypro要和upstream 名称对应
+                     }
+            }
+  }
+```
