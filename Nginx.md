@@ -62,6 +62,7 @@ server {
 ``` javascript
 [root@test conf]# touch fzjh.conf
 [root@test conf]# vi fzjh.conf
+[root@test conf]# /usr/local/nginx/sbin/nginx -c /usr/local/nginx/conf/fzjh.conf
 ```
 ``` javascript
 user root;
