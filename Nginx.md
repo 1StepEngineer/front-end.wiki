@@ -37,4 +37,10 @@ bin  etc  games  include  lib  lib64  libexec  nginx  sbin  share  src
 ``` javascript
 //nginx启动
 [root@test ~]# /usr/local/nginx/sbin/nginx -c /usr/local/nginx/conf/nginx.conf
+//nginx配置文件修改
+[root@test /]# cd /usr/local/nginx/conf
+[root@test conf]# vim nginx.conf
+
+//nginx配置文件重启
+[root@test conf]# /usr/local/nginx/sbin/nginx -s reload
 ```
