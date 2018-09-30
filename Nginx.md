@@ -40,7 +40,16 @@ bin  etc  games  include  lib  lib64  libexec  nginx  sbin  share  src
 //nginx配置文件修改
 [root@test /]# cd /usr/local/nginx/conf
 [root@test conf]# vim nginx.conf
-
+user  root;
+server {
+        listen      8080;
+        server_name  localhost;
+        #charset koi8-r;
+        #access_log  logs/host.access.log  main;
+        location / {
+            root   /root/web/;
+            index  index.html;
+}
 //nginx配置文件重启
 [root@test conf]# /usr/local/nginx/sbin/nginx -s reload
 ```
