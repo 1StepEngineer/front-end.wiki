@@ -2,6 +2,7 @@
 MVVM全称是Model-View-ViewModel。
 Vue是以数据驱动视图，Vue自身将DOM和数据进行绑定，一旦创建绑定，DOM和数据将保持同步。 ViewModel是Vue的核心，它是Vue的一个实例。Vue实例时作用域某个HTML元素上的这个HTML元素可以是body，也可以是某个id所指代的元素。
 # Vue如何实现数据双向绑定？
+Object.defineProperty(对象的数据劫持)，利用setter和getter方法，进行数据的劫持。
 DOMListeners和DataBindings是实现双向绑定的关键。DOMListeners监听页面所有View层DOM元素的变化，当发生变化，Model层的数据随之变化；DataBindings监听Model层的数据，当数据发生变化，View层的DOM元素随之变化。
 # 如何理解Vue的生命周期
 参考： https://segmentfault.com/a/1190000010336178
