@@ -1,5 +1,5 @@
 # css3 新特性有哪些？
-#### animation
+#### 1. animation 动画
 |属性名|含义|
 |---|---|
 | animation-name | 规定需要绑定选择器的keyframe名称 | 
@@ -9,10 +9,29 @@
 | animation-timing-function  | 使用名为三次Cubic Bezier贝塞尔曲线函数的数学函数，来生成速度曲线 |  
 | animation-iteration-count  | 动画播放的次数  | 
 | animation-direction |  是否应该轮流反向播放动画| 
-#### transition过度
+#### 2. transition 过渡
 |属性名|含义|
 |---|---|
 | transiont-property | 属性规定过渡css属性的名称  |  
 | transition-duration  | 完成过渡效果需要多少秒或毫秒 | 
 | transition-timing-function |  linear、ease、ease-in、ease-out、ease-in-out、cubic-bezier(n,n,n,n) | 
 | transition-delay  |  | 
+#### 3. transform 旋转
+旋转、缩放、移动或倾斜 
+|属性名|含义|
+|---|---| 
+| matrix(n,n,n,n,n,n) | 使用六个值的矩阵 | 
+| matrix3d(n,n,n,n,n,n,n,n,n,n,n,n,n,n,n,n) | 使用 16 个值的 4x4 矩阵 | 
+| translate(x,y) | 2D 转换 | 
+| translate3d(x,y,z) | 3D 转换 | 
+| translateX(x) | 只是用 X 轴的值 | 
+| translateY(y) | 只是用Y轴的值 | 
+| translateZ(z) | 只是用Z轴的值 | 
+| scale(x,y) | 2D缩放 | 
+| scale3d(x,y,z) | 3D缩放 | 
+| scaleX(x),scaleY(y),scaleZ(z) |  | 
+| rotate(angle) |  2D 旋转，在参数中规定角度 | 
+| rotate3d(x,y,z,angle) | 3D 旋转 | 
+| rotateX(angle),rotateY(angle),rotateZ(angle) |  | 
+| skew(x-angle,y-angle)  | 定义沿着 X 和 Y 轴的 2D 倾斜转换 | 
+| skewX(angle) skewY(angle) perspective(n) |  | 
