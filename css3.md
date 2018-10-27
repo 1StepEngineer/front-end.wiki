@@ -54,3 +54,18 @@ E:not(s)
 E::not(.s)
 body: nth-child(even), nth-child(odd)
 ```
+#### 5.新增@font-face特性
+font-face可以加载字体样式，而且它还能够加载服务器端的字体文件，让客户端显示客户端所没有安装的字体
+#### 6.word-wrap
+文字换行，省略号的应用
+#### 6. gradient 渐变效果
+线性渐变 linear左上（0% 0%）到右上(0% 100%)
+``` css
+background-image:-webkit-gradient(linear,0% 0%,100% 0%,form(red),to(balck))
+background-image:-webkit-gradient(linear,0% 0%,100% 0%,from(#2A8BBE),
+color-stop(0.33,#AAD010),color-stop(0.33,#FF7F00),to(#FE280E));
+```
+径向渐变radial从一个圆到一个圆的渐变
+``` css
+background:-weblit-gradient(radial,50 50,50,50 50,0,form(black),color-stop(0.5,red),to(blue));
+```
