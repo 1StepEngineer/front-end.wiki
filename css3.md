@@ -58,7 +58,7 @@ body: nth-child(even), nth-child(odd)
 font-face可以加载字体样式，而且它还能够加载服务器端的字体文件，让客户端显示客户端所没有安装的字体
 #### 6.word-wrap
 文字换行，省略号的应用
-#### 6. gradient 渐变效果
+#### 7. gradient 渐变效果
 线性渐变 linear左上（0% 0%）到右上(0% 100%)
 ``` css
 background-image:-webkit-gradient(linear,0% 0%,100% 0%,form(red),to(balck))
@@ -69,3 +69,10 @@ color-stop(0.33,#AAD010),color-stop(0.33,#FF7F00),to(#FE280E));
 ``` css
 background:-weblit-gradient(radial,50 50,50,50 50,0,form(black),color-stop(0.5,red),to(blue));
 ```
+#### 8.阴影shoadow和反射reflect
+#### 9.属性选择器
+E[att^="val"]选择具有att属性且属性值为以val开头的字符串的E元素  
+E[att$="val"]选择具有att属性且属性值为以val结尾的字符串的E元素  
+E[att*="val"]选择具有att属性且属性值为包含val的字符串的E元素
+#### 10.单位
+vh
