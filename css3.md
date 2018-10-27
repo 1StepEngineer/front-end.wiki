@@ -18,6 +18,7 @@
 | transition-delay  |  | 
 #### 3. transform 旋转
 旋转、缩放、移动或倾斜 
+
 |属性名|含义|
 |---|---| 
 | matrix(n,n,n,n,n,n) | 使用六个值的矩阵 | 
@@ -35,3 +36,21 @@
 | rotateX(angle),rotateY(angle),rotateZ(angle) |  | 
 | skew(x-angle,y-angle)  | 定义沿着 X 和 Y 轴的 2D 倾斜转换 | 
 | skewX(angle) skewY(angle) perspective(n) |  | 
+##### 4.新增css3选择器
+``` css
+E:nth-last-child(n) 
+E:nth-of-type(n) 
+E:nth-last-of-type(n) 
+E:last-child 
+E:first-of-type 
+E:only-child 
+E:only-of-type 
+E:empty 
+E:checked 
+E:enabled 
+E:disabled 
+E::selection 
+E:not(s)
+E::not(.s)
+body: nth-child(even), nth-child(odd)
+```
