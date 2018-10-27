@@ -14,5 +14,5 @@
 |---|---|
 | transiont-property | 属性规定过渡css属性的名称  |  
 | transition-duration  | 完成过渡效果需要多少秒或毫秒 | 
-| transition-timing-function |  linear|ease|ease-in|ease-out|ease-in-out|cubic-bezier(n,n,n,n) | 
+| transition-timing-function |  linear、ease、ease-in、ease-out、ease-in-out、cubic-bezier(n,n,n,n) | 
 | transition-delay  |  | 
