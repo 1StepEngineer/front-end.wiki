@@ -8,8 +8,11 @@ DOMListeners和DataBindings是实现双向绑定的关键。DOMListeners监听�
 # 谈谈vue、react、angualr三大框架对比
 ||Vue|react|angular|
 |---|---|---|---|
-|学习成本| -- |jsx|typescript、es6|
-|思想|Virtual DOM <br/> 提供了响应式 (Reactive) 和组件化 (Composable) 的视图组件。<br/>将注意力集中保持在核心库，而将其他功能如路由和全局状态管理交给相关的库|Virtual DOM <br/> 提供了响应式 (Reactive) 和组件化 (Composable) 的视图组件。<br/>将注意力集中保持在核心库，而将其他功能如路由和全局状态管理交给相关的库|脏检查|
+|学习成本| -- |jsx、es6|typescript、es6|
+|思想|Virtual DOM <br/> 提供了响应式 (Reactive) 和组件化 (Composable) 的视图组件。<br/>将其他功能如路由和全局状态管理交给相关的库|Virtual DOM <br/> 提供了响应式 (Reactive) 和组件化 (Composable) 的视图组件。<br/>将其他功能如路由和全局状态管理交给相关的库|脏检查|
+|生态系统|🏆🏆🏆|🏆🏆🏆🏆|🏆🏆🏆|
+|运行性能|🏆🏆🏆🏆|🏆🏆🏆🏆|🏆🏆|
+|指令|思想参考于ng<br/>指令与组件区分||指令组件都是由指令完成|
 # `v-show`和`v-if`的区别
 `v-show`:指令是通过修改元素的display属性让其显示或者隐藏  
 `v-if`:直接销毁和重建DOM达到让元素显示和隐藏的效果
