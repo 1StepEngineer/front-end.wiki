@@ -4,7 +4,10 @@ Vue是以数据驱动视图，Vue自身将DOM和数据进行绑定，一旦创�
 # Vue如何实现数据双向绑定？
 DOMListeners和DataBindings是实现双向绑定的关键。DOMListeners监听页面所有View层DOM元素的变化，当发生变化，Model层的数据随之变化；DataBindings监听Model层的数据，当数据发生变化，View层的DOM元素随之变化。
 # 如何理解Vue的生命周期
- ![avatar](https://mirror198829.github.io/static/vue/shengming.png)
+参考： https://segmentfault.com/a/1190000010336178
+![avatar](https://mirror198829.github.io/static/vue/shengming.png)
+![avatar](https://mirror198829.github.io/static/vue/shengmingshili.jpg)
+
 # 组件相关
 # 谈谈vue、react、angualr三大框架对比
 ||Vue|react|angular|
