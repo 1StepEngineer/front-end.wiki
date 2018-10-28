@@ -36,6 +36,21 @@ function addHandlers(nodes){
 # 原型相关
 通过`_proto_`指向原型对象
 ![avatar](https://mirror198829.github.io/static/js/obj.jpg)
+#### 方法一：Object.create
+``` javascript
+let landRover = {
+ name:"car",
+ start:function(){
+   console.log(`start ${this.logo}`)
+ }
+}
+let landWind = Object.create(landRover)
+landWind.logo = 'landWind'
+
+let landCruiser = Object.create(landRover)
+landCruiser.logo = 'landCruiser'
+```
+#### 方法二：构造函数
 ``` javascript
 //Car构造函数
 function Car(logo){
