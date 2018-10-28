@@ -215,6 +215,16 @@ Object.assign()实现的依然是浅拷贝
 #### 深拷贝的实现
 `let obj2 = JSON.parse(JSON.stringify(obj))`  
 但是该方法在function等内容的时候，无法拷贝
+``` javascript
+let obj1 = {
+  name:'111',
+  age:12,
+  fn:function(){
+    
+ }
+}
+let obj2 = JSON.parse(JSON.stringify(obj1)) //{name:"111",age:12},其中的fun是无法被拷贝出来的
+```
 
 
 
