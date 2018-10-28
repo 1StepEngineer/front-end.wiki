@@ -5,6 +5,7 @@
 保存现场  
 封装
 #### 闭包的典型问题
+错误示例：
 ``` javascript
 function addHandlers(nodes){
    for(var i=0; i< nodes.length; i ++){
@@ -18,6 +19,19 @@ function addHandlers(nodes){
 * 因为：node.onclick是在实际点击的时候才会调用，此时的i已经变成了nodes.length;
 * 所以：无论点击的节点是那个结果都是nodes.length。
 */
+```
+正确示例：
+``` javascript
+function addHandlers(nodes){
+  function helper(i){
+    return function(){
+       alert(i)
+    } 
+  }
+  for(var i=0;i<nodes.length;i++){
+       nodes[i].onclick = helper(i)
+  }
+}
 ```
 # 面向对象（oop）
 ES6：https://github.com/Mirror198829/front-end/wiki/ES6#class%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8
