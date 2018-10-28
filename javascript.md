@@ -15,8 +15,8 @@ function addHandlers(nodes){
 }
 /**
 * 每次点击节点的alert数字都是一样。
-* 因为：node.onclick是在实际点击的时候才会调用，此时的i已经变成了nodes.length++;
-* 所以：无论点击的节点是那个结果都是nodes.length++。
+* 因为：node.onclick是在实际点击的时候才会调用，此时的i已经变成了nodes.length;
+* 所以：无论点击的节点是那个结果都是nodes.length。
 */
 ```
 # 面向对象（oop）
