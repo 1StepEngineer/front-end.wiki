@@ -54,6 +54,32 @@ let landWind = new Car('landWind')
 //调用方法
 landRover.start()
 ```
+#### 原型链示例
+``` javascript
+//Car构造函数
+function Car(logo){
+this.logo = logo || "unknown name"
+}
+//设置Car的prototype属性
+Car.prototype = {
+ name:'car',
+ start:function(){
+	console.log(`start ${this.logo}`)
+ }
+}
+//创建对象
+let landRover = new Car('landRover')
+
+//LandRover构造函数
+function LandRover(num){
+ this.num = num;
+}
+//设置LandRover的prototype属性
+LandRover.prototype = landRover
+//创建LandRover对象
+let landRover1 = new LandRover(10)
+let landRover2 = new LandRover(20)
+```
 ![avatar](https://mirror198829.github.io/static/js/prototype.jpg)
 # 面向对象（oop）
 ES6：https://github.com/Mirror198829/front-end/wiki/ES6#class%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8
