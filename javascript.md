@@ -34,6 +34,7 @@ function addHandlers(nodes){
 }
 ```
 # 原型相关
+通过`_proto_`指向原型对象
 # 面向对象（oop）
 ES6：https://github.com/Mirror198829/front-end/wiki/ES6#class%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8
 ``` javascript
