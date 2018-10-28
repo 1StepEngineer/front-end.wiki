@@ -1,3 +1,24 @@
+# 什么是`闭包`？
+闭包是指有权访问另一个函数作用域中变量的函数。  
+创建闭包的方式就是在一个函数内部创建另外一个函数。
+#### 闭包的应用
+保存现场  
+封装
+#### 闭包的典型问题
+``` javascript
+function addHandlers(nodes){
+   for(var i=0; i< nodes.length; i ++){
+    nodes[i].onclick = function(){
+      alert(i)
+}
+}
+}
+/**
+* 每次点击节点的alert数字都是一样。
+* 因为：node.onclick是在实际点击的时候才会调用，此时的i已经变成了nodes.length++;
+* 所以：无论点击的节点是那个结果都是nodes.length++。
+*/
+```
 # 面向对象（oop）
 ES6：https://github.com/Mirror198829/front-end/wiki/ES6#class%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8
 ``` javascript
