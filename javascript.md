@@ -211,6 +211,7 @@ extend( CreateStar.prototype, CreatePerson.prototype ) //优化之后的结果
 # 深拷贝与浅拷贝？如何实现深拷贝
 `浅拷贝`：只是将数据中存放的引用拷贝下来，依旧指向同一个存放地址  
 `深拷贝`：将数据中所有的数据拷贝下来，而不是引用。拷贝下来的数据的修改不会影响原数据。  
+Object.assign()实现的依然是浅拷贝 
 #### 深拷贝的实现
 `let obj2 = JSON.parse(JSON.stringify(obj))`  
 但是该方法在function等内容的时候，无法拷贝
