@@ -35,6 +35,26 @@ function addHandlers(nodes){
 ```
 # 原型相关
 通过`_proto_`指向原型对象
+![avatar](https://mirror198829.github.io/static/js/obj.jpg)
+``` javascript
+//Car构造函数
+function Car(logo){
+this.logo = logo || "unknown name"
+}
+//设置Car的prototype属性
+Car.prototype = {
+ name:'car',
+ start:function(){
+	console.log(`start ${this.logo}`)
+ }
+}
+//创建对象
+let landRover = new Car('landRover')
+let landWind = new Car('landWind')
+//调用方法
+landRover.start()
+```
+![avatar](https://mirror198829.github.io/static/js/prototype.jpg)
 # 面向对象（oop）
 ES6：https://github.com/Mirror198829/front-end/wiki/ES6#class%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8
 ``` javascript
