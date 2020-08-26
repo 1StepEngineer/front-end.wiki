@@ -6,5 +6,9 @@
 # cnpm安装
 `npm install -g cnpm --registry=https://registry.npm.taobao.org`
 
-# vue-cli2安装
+# vue-cli2
+### 安装
 `cnpm install -g vuel-cli`
+
+### vue-cli2创建项目
+`vue init webpack projectName`
