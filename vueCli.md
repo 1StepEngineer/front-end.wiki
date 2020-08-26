@@ -8,7 +8,9 @@
 
 # vue-cli2
 ### 安装
-`cnpm install -g vuel-cli`
+`cnpm install -g vuel-cli`  
+确认安装成功
+`vue -V`查看版本号
 
 ### vue-cli2创建项目
 `vue init webpack projectName`
