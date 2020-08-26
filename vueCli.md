@@ -22,4 +22,5 @@
 # vue-cli3
 ### 安装
 安装前，需要卸载vue-cli2
-`npm uninstall vue-cli -g`
+`npm uninstall vue-cli -g`  
+如果卸载完`vue -V`还有版本号，则需要`cnpm uninstall vue-cli -g`
