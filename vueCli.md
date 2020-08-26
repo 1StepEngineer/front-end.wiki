@@ -12,3 +12,12 @@
 
 ### vue-cli2创建项目
 `vue init webpack projectName`
+
+### 配置内容注意项
+*  Install vue-router? (Y)
+*  Use ESlint to lint your code?(Y) ESlint是个代码风格管理工具，是用来统一代码风格的，一般项目中会使用。
+
+# vue-cli3
+### 安装
+安装前，需要卸载vue-cli2
+`npm uninstall vue-cli -g`
