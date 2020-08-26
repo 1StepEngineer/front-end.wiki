@@ -1,0 +1,4 @@
+# -S -D参数
+* -S，--save 安装包信息将加入到dependencies(生产阶段的依赖）
+* -D，--save--dev 安装包信息加入到devDependecies（开发阶段的依赖）
+* i是install的缩写
