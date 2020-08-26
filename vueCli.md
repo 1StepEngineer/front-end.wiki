@@ -5,3 +5,6 @@
 
 # cnpm安装
 `npm install -g cnpm --registry=https://registry.npm.taobao.org`
+
+# vue-cli2安装
+`cnpm install -g vuel-cli`
