@@ -25,3 +25,6 @@
 `npm uninstall vue-cli -g`  
 如果卸载完`vue -V`还有版本号，则需要`cnpm uninstall vue-cli -g`  
 如果还是未删除成功，则需要 `C:\Users\user\AppData\Roaming\npm`目录，删除相关bin
+
+### vue-cli3项目创建
+`vue create hello-world`
