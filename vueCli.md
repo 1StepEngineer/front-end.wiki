@@ -28,3 +28,11 @@
 
 ### vue-cli3项目创建
 `vue create hello-world`
+
+# vuecli2 与 vuecli3/4 的区别
+| 区别 | vueCli2| vueCli3/4 |
+|---|---|---|
+|安装卸载命令| npm install -g vue-cli <br/>npm uninstall -g vue-cli|npm install -g @vue/cli<br/>npm uninstall -g @vue/cli|
+|项目创建命令|vue init webpack vue-cli2|vue create vue-cli4|
+|项目目录结构|---|- build、config、static <br/> - index.html <br/> +public|
+|项目启动命令|npm run dev|npm run serve|
