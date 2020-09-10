@@ -1,5 +1,5 @@
-# asycn/awat
-[asycn/awat 使用说明](https://github.com/Mirror198829/promise)
+# asycn/await
+[asycn/await 使用说明](https://github.com/Mirror198829/promise)
 # 【字符串】补白
 `str.padStart(targetLength [, padString])`  
 `str.padEnd(targetLength [, padString])`
@@ -23,4 +23,26 @@ console.log(Object.getOwnPropertyDescriptors(datas))
 //Lilei: {value: 90, writable: true, enumerable: true, configurable: true}
 //Wang: {value: 67, writable: true, enumerable: true, configurable: true}
 //Zhang: {value: 50, writable: true, enumerable: false, configurable: true}
+```
+
+# Object.values 和 Object.entries
+#### Object.values
+``` javascript
+const obj = { x: 'xxx', y: 1 };
+Object.values(obj); // ['xxx', 1]
+
+const obj = ['e', 's', '8']; // same as { 0: 'e', 1: 's', 2: '8' };
+Object.values(obj); // ['e', 's', '8']
+
+Object.values('es8'); // ['e', 's', '8']
+```
+#### Object.entries
+``` javascript
+const obj = { x: 'xxx', y: 1 };
+Object.entries(obj); // [['x', 'xxx'], ['y', 1]]
+
+const obj = ['e', 's', '8'];
+Object.entries(obj); // [['0', 'e'], ['1', 's'], ['2', '8']]
+
+Object.entries('es8'); // [['0', 'e'], ['1', 's'], ['2', '8']]
 ```
