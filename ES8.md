@@ -1,4 +1,4 @@
-# asycn/awati
+# asycn/awat
 [asycn/awat 使用说明](https://github.com/Mirror198829/promise)
 # 【字符串】补白
 `str.padStart(targetLength [, padString])`  
