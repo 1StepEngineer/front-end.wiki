@@ -11,3 +11,14 @@
 'es8'.padEnd(6, 'woof');  // 'es8woo'
 'es8'.padEnd(14, 'wow');  // 'es8wowwowwowwo'
 ```
+# Object.getOwnPropertyDescriptors
+获取【Object】描述符
+``` javascript
+let datas = {Lilei:90,Wang:67,Zhang:50}
+Object.defineProperty(datas,'Zhang',{enumerable:false})
+console.log(Object.keys(datas)) //(2) ["Lilei", "Wang"]
+console.log(Object.getOwnPropertyDescriptors(datas)) 
+//Lilei: {value: 90, writable: true, enumerable: true, configurable: true}
+//Wang: {value: 67, writable: true, enumerable: true, configurable: true}
+//Zhang: {value: 50, writable: true, enumerable: false, configurable: true}
+```
