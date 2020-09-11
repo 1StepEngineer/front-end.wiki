@@ -15,3 +15,5 @@ async function test() {
 }
 test()
 ```
+# Promise.prototype.finally()
+promise的兜底操作，无论是resolve还是reject，都会走到这个方法
