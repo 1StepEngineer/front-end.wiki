@@ -17,3 +17,20 @@ test()
 ```
 # Promise.prototype.finally()
 promise的兜底操作，无论是resolve还是reject，都会走到这个方法
+``` javascript
+function Gen(time) {
+    return new Promise((resolve, reject) => {
+        setTimeout(() => {
+            if (time < 500) {
+                resolve(time)
+            } else {
+                reject(time)
+            }
+        }, time)
+    })
+}
+Gen(Math.random()*1000)
+    .then(val => console.log('resolve',val))
+    .catch(err => console.log('err',err))
+    .finally(()=>{console.log('finnish')})
+```
