@@ -49,3 +49,17 @@ console.log(obj2) //{a: 1, b: 2, c: 3}
 obj1.a = 6
 console.log(obj1,obj2) //{a: 6, b: 2} {a: 1, b: 2, c: 3} 证明是深拷贝
 ```
+> rest
+``` javascript
+let obj = {
+    name:'xxx',
+    age:18,
+    id:10,
+    sex:'male',
+    hobby:'dance'
+}
+let {name,id,...rest}=obj
+console.log(name) //'xxx'
+console.log(id) //10
+console.log(rest)//{age: 18, sex: "male", hobby: "dance"}
+```
