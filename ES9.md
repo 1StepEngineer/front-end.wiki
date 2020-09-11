@@ -63,3 +63,4 @@ console.log(name) //'xxx'
 console.log(id) //10
 console.log(rest)//{age: 18, sex: "male", hobby: "dance"}
 ```
+# [正则] dotAll 命名分组捕获 后行断言
