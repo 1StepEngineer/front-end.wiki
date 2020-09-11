@@ -34,3 +34,18 @@ Gen(Math.random()*1000)
     .catch(err => console.log('err',err))
     .finally(()=>{console.log('finnish')})
 ```
+# 【object】 spread/扩展 rest/拆分
+> spread
+``` javascript
+let obj1 = {
+    a:1,
+    b:2
+}
+let obj2 = {
+    ...obj1,
+    c:3
+}
+console.log(obj2) //{a: 1, b: 2, c: 3}
+obj1.a = 6
+console.log(obj1,obj2) //{a: 6, b: 2} {a: 1, b: 2, c: 3} 证明是深拷贝
+```
